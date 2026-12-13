@@ -2,5 +2,5 @@
 export const links = {
   github: 'https://github.com/Kaifmomin57*',
   linkedin: 'https://www.linkedin.com/in/mohammad-kaif-momin-08469033b/',
-  resume: '/Mohammad_Kaif_Momin_Resume.pdf'
+  resume: '/Mohammad_Kaif_Momin_Resume.pdf.pdf'
 };
